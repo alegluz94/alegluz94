@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=alegluz94&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Operaciones%20%C2%B7%20Automatizaci%C3%B3n%20%C2%B7%20IA&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://github.com/alegluz94">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=620&lines=Convierto+procesos+de+almac%C3%A9n+en+flujos+autom%C3%A1ticos;Agentes+de+IA+que+trabajan+mientras+yo+duermo;Si+lo+hago+dos+veces%2C+lo+automatizo" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=620&lines=Si+lo+hago+dos+veces%2C+lo+automatizo" alt="typing"/>
 </a>
 
 📍 Madrid, España
