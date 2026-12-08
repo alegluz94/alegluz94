@@ -19,6 +19,17 @@
 - ⚙️ **Automatización:** scripts PowerShell/Python, tareas programadas y copias con control de versiones.
 - 📚 **Gestión del conocimiento:** todo en un vault de Obsidian versionado en Git.
 
+### 📦 Proyectos
+
+| Proyecto | Qué es |
+|---|---|
+| [**Timón**](https://github.com/alegluz94/timon) | App local para trabajar con Claude Code desde varias cuentas a la vez: chats, permisos, metas y uso de cada cuenta. Node sin dependencias. |
+| [**MAD01 · simulador**](https://github.com/alegluz94/mad01-app) | Simulador web de un almacén logístico: motor determinista en TypeScript, escenarios en SQLite y vista 3D con Three.js. |
+| [**MAD01 · gemelo digital**](https://github.com/alegluz94/mad01-gemelo) | Réplica 3D del almacén a escala de plano, con el día entero de operación animado. Origen del simulador. |
+| [**Almacén de agentes**](https://github.com/alegluz94/almacen-agentes) | Panel que dibuja los agentes de Claude como operarios en la nave: quién trabaja, en qué y cuántos tokens lleva. |
+
+<sub>Repos privados por ahora.</sub>
+
 ### 🛠️ Herramientas
 
 <p>
